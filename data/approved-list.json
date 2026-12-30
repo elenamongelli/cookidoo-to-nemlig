@@ -1,67 +1,358 @@
 {
-  "sourceSha256": "bbaacf1c169fba5535f326f34e2682aa163cd60b41e5f3f465fed62c7f1fc0a0",
-  "productsSha256": "40f55cd38fa9a9ec16ba7e574c389ce90d38d06110ae76f882503556cbdfa213",
+  "sourceSha256": "375b6cb0d68c9439ed79359cdbdc1550a1802a0880613ac69669856b739e446f",
+  "productsSha256": "880ee2c81fe17d53b0555d2c1124dcdcb6a6a6146f923e6c6f17f1879083ca3d",
   "purchases": [
-    ["5051480", 1, [3]],
-    ["5041946", 1, [4]],
-    ["5007029", 1, [7]],
-    ["5046333", 1, [15]],
-    ["5060560", 1, [16]],
-    ["2301138", 3, [19]],
-    ["922765", 1, [20]],
-    ["2301197", 9, [21, 65]],
-    ["2301133", 2, [22]],
-    ["5070217", 1, [25]],
-    ["5056391", 1, [26]],
-    ["5010800", 1, [29, 30]],
-    ["5001628", 1, [31]],
-    ["5602312", 1, [32]],
-    ["5012402", 1, [35, 36, 47, 48]],
-    ["2301199", 1, [39]],
-    ["5060611", 1, [40]],
-    ["801005", 1, [41]],
-    ["5043420", 1, [42]],
-    ["5002545", 2, [43]],
-    ["5059016", 1, [44]],
-    ["106499", 2, [45]],
-    ["5027935", 1, [46]],
-    ["5001729", 1, [50]],
-    ["100160", 2, [52, 53]],
-    ["2301103", 2, [55]],
-    ["5029778", 3, [56]],
-    ["5602879", 2, [59, 60]],
-    ["5019859", 3, [63]],
-    ["5037201", 1, [64]],
-    ["5011225", 1, [66]],
-    ["5067098", 1, [10, 11, 12]]
+    [
+      "5015534",
+      1,
+      [
+        3
+      ]
+    ],
+    [
+      "5013957",
+      1,
+      [
+        9
+      ]
+    ],
+    [
+      "5007029",
+      1,
+      [
+        12
+      ]
+    ],
+    [
+      "5030750",
+      2,
+      [
+        13
+      ]
+    ],
+    [
+      "707013",
+      2,
+      [
+        16
+      ]
+    ],
+    [
+      "5011225",
+      1,
+      [
+        18,
+        68,
+        76
+      ]
+    ],
+    [
+      "5069870",
+      2,
+      [
+        23
+      ]
+    ],
+    [
+      "5050278",
+      1,
+      [
+        27
+      ]
+    ],
+    [
+      "2301138",
+      8,
+      [
+        30,
+        65,
+        75
+      ]
+    ],
+    [
+      "5056391",
+      1,
+      [
+        33
+      ]
+    ],
+    [
+      "5056748",
+      1,
+      [
+        34
+      ]
+    ],
+    [
+      "5604817",
+      1,
+      [
+        37
+      ]
+    ],
+    [
+      "5043732",
+      1,
+      [
+        44
+      ]
+    ],
+    [
+      "5060611",
+      2,
+      [
+        45,
+        74
+      ]
+    ],
+    [
+      "2301108",
+      1,
+      [
+        46,
+        51,
+        66
+      ]
+    ],
+    [
+      "106499",
+      1,
+      [
+        47
+      ]
+    ],
+    [
+      "5029778",
+      1,
+      [
+        48
+      ]
+    ],
+    [
+      "5002545",
+      3,
+      [
+        52,
+        60
+      ]
+    ],
+    [
+      "5068105",
+      1,
+      [
+        53
+      ]
+    ],
+    [
+      "5012283",
+      1,
+      [
+        54,
+        72
+      ]
+    ],
+    [
+      "5606634",
+      1,
+      [
+        55
+      ]
+    ],
+    [
+      "5001729",
+      1,
+      [
+        57
+      ]
+    ],
+    [
+      "2301199",
+      1,
+      [
+        58
+      ]
+    ],
+    [
+      "2301103",
+      2,
+      [
+        59
+      ]
+    ],
+    [
+      "2301101",
+      2,
+      [
+        62
+      ]
+    ],
+    [
+      "5070702",
+      1,
+      [
+        69
+      ]
+    ],
+    [
+      "5055531",
+      1,
+      [
+        70
+      ]
+    ],
+    [
+      "5060793",
+      1,
+      [
+        71
+      ]
+    ],
+    [
+      "5037201",
+      2,
+      [
+        84
+      ]
+    ],
+    [
+      "5066569",
+      1,
+      [
+        79
+      ]
+    ],
+    [
+      "5602879",
+      1,
+      [
+        80,
+        81
+      ]
+    ],
+    [
+      "5059016",
+      1,
+      [
+        85
+      ]
+    ],
+    [
+      "5019859",
+      5,
+      [
+        86
+      ]
+    ]
   ],
   "estimatedSkus": [
     "2301138",
-    "2301103",
-    "5046333",
-    "2301199",
-    "5002545",
     "5029778",
-    "5043420",
-    "5027935",
-    "5001729",
-    "100160"
+    "5002545",
+    "5068105",
+    "2301103",
+    "2301101",
+    "5060793"
   ],
   "substitutions": {
-    "801005": "Standing preference: fresh spinach to frozen.",
-    "922765": "Frozen blueberries chosen over the organic 200 g punnet.",
-    "5007029": "Diced bacon replaces guanciale.",
-    "5010800": "Fresh champignons replace the dried porcini and dried mushroom lines; dried and fresh weights are not equated.",
-    "5011225": "Skyr replaces Greek yoghurt.",
-    "5012402": "Fresh coriander replaces coriander seeds and ground coriander; weights are not equated.",
-    "5037201": "Chosen for the gluten-free bread line, per invoice.",
-    "5046333": "Skin-on salmon portions are accepted for skinless fillets; counted fillets use the 150 g estimate.",
-    "5059016": "Washed 1 kg potatoes chosen over baking potatoes.",
-    "5067098": "Salad cheese cubes replace Parmigiano Reggiano and the generic hard cheese; weights are not equated."
+    "707013": "User-approved cottage cheese for goat cheese.",
+    "2301108": "Standing purchasing group: use preferred onions for the onion requirements.",
+    "5001729": "User approved one 50 g lemongrass pack for the quantity-unspecified fresh-lemongrass line.",
+    "5002545": "User approved the three aubergines for both the 400 g and round-purple aubergine requirements; the configured 300 g per item rule is used.",
+    "5007029": "User-approved bacon for guanciale.",
+    "5011225": "User-approved Skyr for Greek yogurt.",
+    "5012283": "User approved one 3-leek pack for both leek requirements (100 g and 140 g).",
+    "5030750": "User-approved Serrano for the cooked-ham requirement.",
+    "5037201": "User-approved Specialbrød for the gluten-free-bread line; baguette and Manitoba buns are not assigned.",
+    "5060611": "User approved the two 400 g broccoli packs for both broccoli requirements (130 g and 500 g).",
+    "5060793": "The cooking-cream alternative is accepted for cooking cream.",
+    "5066569": "User-approved one pita pack for the pita-bread line.",
+    "5068105": "User approved one small Hokkaido for 350 g pumpkin pulp; the configured 400 g per item rule is used.",
+    "5069870": "User-approved tuna poke for fresh tuna.",
+    "5606634": "User-approved Crokii cabbage for the Savoy-cabbage requirement."
   },
+  "unresolved": [
+    {
+      "line": 19,
+      "sku": "5019859",
+      "reason": "No configured conversion from g to ml; clarification required.",
+      "quantityUncertain": true
+    },
+    {
+      "line": 24,
+      "sku": "5066466",
+      "reason": "The invoice pack is identified as 23-27 pieces, but no verified gram weight is configured for the 150 g peeled-shrimp requirement.",
+      "quantityUncertain": true
+    },
+    {
+      "line": 49,
+      "sku": "2301119",
+      "reason": "The invoice has Forårsløg, but 'cebollín' could mean scallion or chives; this match is not confirmed."
+    },
+    {
+      "line": 50,
+      "sku": "5002527",
+      "reason": "The invoice has one 250 g pack, below the 330 g requirement; remaining quantity is not evidenced."
+    },
+    {
+      "line": 56,
+      "sku": "2301199",
+      "reason": "The invoice has a generic cucumber, not a confirmed Lebanese cucumber."
+    },
+    {
+      "line": 61,
+      "sku": "5054806",
+      "reason": "The list says '8 ounce'; the current parser does not resolve that as a weight, so the quantity is unconfirmed.",
+      "quantityUncertain": true
+    },
+    {
+      "line": 73,
+      "sku": "5019859",
+      "reason": "No configured conversion from g to ml; clarification required.",
+      "quantityUncertain": true
+    },
+    {
+      "line": 77,
+      "sku": "5019859",
+      "reason": "No configured conversion from g to ml; clarification required.",
+      "quantityUncertain": true
+    }
+  ],
   "excluded": [
-    [49, "Not on the invoice; not purchased for this list."],
-    [51, "Not on the invoice; not purchased for this list."],
-    [54, "Not on the invoice; not purchased for this list."]
+    [
+      4,
+      "Not purchased on this invoice; excluded for this list only."
+    ],
+    [
+      7,
+      "The invoice has jasmine rice, not the requested sushi rice; no substitution was approved."
+    ],
+    [
+      8,
+      "Not purchased on this invoice; excluded for this list only."
+    ],
+    [
+      17,
+      "Not purchased on this invoice; excluded for this list only."
+    ],
+    [
+      20,
+      "Not purchased on this invoice; excluded for this list only."
+    ],
+    [
+      40,
+      "Not purchased on this invoice; excluded for this list only."
+    ],
+    [
+      41,
+      "Not purchased on this invoice; excluded for this list only."
+    ],
+    [
+      67,
+      "Not purchased on this invoice; excluded for this list only."
+    ],
+    [
+      78,
+      "Baguette and Manitoba buns were not approved for the homemade-sliced-bread requirement; excluded for this list only."
+    ]
   ]
 }

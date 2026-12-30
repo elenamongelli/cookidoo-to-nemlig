@@ -219,6 +219,19 @@
       ]
     }
   },
+  "2301119": {
+    "name": "Forårsløg 1 bdt.",
+    "pack": {
+      "amount": 1,
+      "unit": "count"
+    },
+    "aliases": {
+      "it": ["cipollotto", "cipollini", "scalogno"],
+      "en": ["scallion", "green onion", "spring onion"],
+      "da": ["forårsløg", "grønløg"],
+      "es": ["cebolla de primavera", "cebolleta"]
+    }
+  },
   "2301133": {
     "name": "Pære Conference 1 stk.",
     "aliases": {
@@ -313,6 +326,18 @@
       "defaultUnit": "g"
     }
   },
+  "5003207": {
+    "name": "Persille bredbladet 180 g",
+    "url": "https://www.nemlig.com/persille-bredbladet-5003207",
+    "rules": {
+      "form": "fresh"
+    },
+    "aliases": {
+      "it": ["prezzemolo"],
+      "en": ["parsley", "flat leaf parsley"],
+      "da": ["persille", "bredbladet persille", "persille bredbladet"]
+    }
+  },
   "5004946": {
     "name": "Chili rød øko. 1 stk.",
     "rules": {
@@ -360,6 +385,15 @@
       "en": ["bacon", "diced bacon"],
       "da": ["bacon", "bacon i tern"],
       "es": ["beicon", "panceta"]
+    }
+  },
+  "5007899": {
+    "name": "Pepsi Max (dåse) 6 x 0,33 l",
+    "aliases": {
+      "it": ["pepsi max"],
+      "en": ["pepsi max"],
+      "da": ["pepsi max"],
+      "es": ["pepsi max"]
     }
   },
   "5008330": {
@@ -476,6 +510,30 @@
       "es": ["cilantro", "cilantro fresco", "coriandro fresco"]
     }
   },
+  "5012403": {
+    "name": "Rosmarin 50 g",
+    "url": "https://www.nemlig.com/rosmarin-5012403",
+    "rules": {
+      "form": "fresh"
+    },
+    "aliases": {
+      "it": ["rosmarino"],
+      "en": ["rosemary"],
+      "da": ["rosmarin"]
+    }
+  },
+  "5012405": {
+    "name": "Basilikum 50 g",
+    "url": "https://www.nemlig.com/basilikum-5012405",
+    "rules": {
+      "form": "fresh"
+    },
+    "aliases": {
+      "it": ["basilico fresco in foglie"],
+      "en": ["fresh basil leaves"],
+      "da": ["friske basilikumblade"]
+    }
+  },
   "5012894": {
     "name": "Purløg 20 g",
     "aliases": {
@@ -499,6 +557,28 @@
       "it": ["quinoa", "quinoa rossa"],
       "en": ["quinoa", "red quinoa"],
       "da": ["quinoa", "rød quinoa"]
+    }
+  },
+  "5015534": {
+    "name": "Pistacienødder u. skal øko. 50 g",
+    "url": "https://www.nemlig.com/pistacienoedder-u-skal-oeko-5015534",
+    "notes": "Approved 2026-11-02: unsalted shelled kernels; user removes skins for recipes requesting spellati.",
+    "aliases": {
+      "it": ["pistacchi", "pistacchi al naturale, sgusciati e spellati"],
+      "en": ["unsalted shelled pistachios", "shelled pistachios"],
+      "da": ["pistacienødder uden skal", "pistacienødder u. skal"]
+    }
+  },
+  "5016560": {
+    "name": "Ingefær øko. 200 g",
+    "url": "https://www.nemlig.com/ingefaer-oeko-5016560",
+    "rules": {
+      "form": "fresh"
+    },
+    "aliases": {
+      "it": ["zenzero fresco"],
+      "en": ["fresh ginger"],
+      "da": ["frisk ingefær"]
     }
   },
   "5016563": {
@@ -591,6 +671,15 @@
       "es": ["calabacín", "calabacines"]
     }
   },
+  "5029847": {
+    "name": "Pecorino Romano 200 g",
+    "url": "https://www.nemlig.com/pecorino-romano-5029847",
+    "aliases": {
+      "it": ["pecorino", "pecorino romano"],
+      "en": ["pecorino", "pecorino romano"],
+      "da": ["pecorino", "pecorino romano"]
+    }
+  },
   "5030750": {
     "name": "Serrano Reserva Consortio 60 g",
     "aliases": {
@@ -656,6 +745,15 @@
       "en": ["gluten free bread", "gluten-free bread"],
       "da": ["glutenfri brød", "glutenfrit brød", "specialbrød"],
       "es": ["pan sin gluten"]
+    }
+  },
+  "5037202": {
+    "name": "Baguette m. chiafrø 240 g",
+    "aliases": {
+      "it": ["baguette"],
+      "en": ["baguette", "bread"],
+      "da": ["baguette", "brød"],
+      "es": ["baguette", "pan"]
     }
   },
   "5041946": {
@@ -748,6 +846,15 @@
       "es": ["salmón", "filetes de salmón", "salmón sin piel"]
     }
   },
+  "5046783": {
+    "name": "Håndsæbe refill (flydende) 1 l",
+    "aliases": {
+      "it": ["sapone", "sapone liquido"],
+      "en": ["hand soap", "liquid soap"],
+      "da": ["håndsæbe", "flydende sæbe"],
+      "es": ["jabón de manos", "jabón líquido"]
+    }
+  },
   "5047006": {
     "name": "Safran 0,5 g",
     "aliases": {
@@ -815,6 +922,18 @@
         "rodajas de limón",
         "rodajas de lima"
       ]
+    }
+  },
+  "5048583": {
+    "name": "Hokkaido øko. 1 stk.",
+    "url": "https://www.nemlig.com/hokkaido-oeko-5048583",
+    "rules": {
+      "form": "fresh"
+    },
+    "aliases": {
+      "it": ["zucca", "polpa di zucca"],
+      "en": ["pumpkin", "pumpkin flesh", "hokkaido"],
+      "da": ["græskar", "hokkaido"]
     }
   },
   "5049646": {
@@ -914,6 +1033,15 @@
       "es": ["ajo en malla"]
     }
   },
+  "5055531": {
+    "name": "Jordbær øko. 250 g",
+    "aliases": {
+      "it": ["fragola", "fragole"],
+      "en": ["strawberry", "strawberries"],
+      "da": ["jordbær"],
+      "es": ["fresa", "fresas"]
+    }
+  },
   "5055532": {
     "name": "Blåbær øko. 200 g",
     "aliases": {
@@ -921,6 +1049,23 @@
       "en": ["blueberry", "blueberries"],
       "da": ["blåbær", "økologiske blåbær"],
       "es": ["arándano", "arándanos"]
+    }
+  },
+  "5055603": {
+    "name": "Chili flager 90 g",
+    "url": "https://www.nemlig.com/chili-flager-5055603",
+    "rules": {
+      "form": "dried"
+    },
+    "aliases": {
+      "it": ["peperoncino rosso secco", "peperoncino secco"],
+      "en": [
+        "dried red chilli",
+        "dried red chili",
+        "chilli flakes",
+        "chili flakes"
+      ],
+      "da": ["chiliflager", "chili flager"]
     }
   },
   "5055608": {
@@ -961,6 +1106,19 @@
         "chicken breast fillet"
       ],
       "da": ["kylling", "kyllingebryst", "kyllingebrystfilet"]
+    }
+  },
+  "5056748": {
+    "name": "Mørbrad af gris øko. 1 stk.",
+    "rules": {
+      "form": "fresh",
+      "gramsPerItem": 600
+    },
+    "aliases": {
+      "it": ["filetto di maiale", "filetto di maiale biologico"],
+      "en": ["pork tenderloin", "pork fillet"],
+      "da": ["mørbrad", "mørbrad af gris"],
+      "es": ["lomo de cerdo", "fillete de cerdo"]
     }
   },
   "5059016": {
@@ -1078,6 +1236,18 @@
       "es": ["salmón", "filetes de salmón", "salmón sin piel"]
     }
   },
+  "5061570": {
+    "name": "Kaffir limeblade 10 g",
+    "url": "https://www.nemlig.com/kaffir-limeblade-5061570",
+    "rules": {
+      "form": "dried"
+    },
+    "aliases": {
+      "it": ["foglie di lime kaffir"],
+      "en": ["kaffir lime leaves", "kaffir lime leaf"],
+      "da": ["kaffir limeblade"]
+    }
+  },
   "5062103": {
     "name": "Tranebær 100 g",
     "rules": {
@@ -1106,6 +1276,20 @@
       "en": ["flaxseed", "flaxseeds", "flax seeds", "linseed", "linseeds"],
       "da": ["hørfrø"],
       "es": ["semillas de lino", "semillas de linaza", "linaza"]
+    }
+  },
+  "5063928": {
+    "name": "Sorte oliven u. sten 350 g",
+    "url": "https://www.nemlig.com/sorte-oliven-u-sten-5063928",
+    "pack": {
+      "amount": 170,
+      "unit": "g"
+    },
+    "notes": "Pack amount is drained weight. Pieces per jar are not stated; count requirements remain unresolved.",
+    "aliases": {
+      "it": ["olive nere"],
+      "en": ["black olives", "pitted black olives"],
+      "da": ["sorte oliven", "sorte oliven uden sten"]
     }
   },
   "5064676": {
@@ -1167,6 +1351,20 @@
       "es": ["zumo de naranja", "jugo de naranja"]
     }
   },
+  "5065559": {
+    "name": "Kapers 100 g",
+    "url": "https://www.nemlig.com/kapers-5065559",
+    "pack": {
+      "amount": 60,
+      "unit": "g"
+    },
+    "notes": "Approved 2026-11-02: vinegar-brined capers substitute for capperi sotto sale; pack amount is drained weight.",
+    "aliases": {
+      "it": ["capperi", "capperi sotto sale"],
+      "en": ["capers", "capers in vinegar"],
+      "da": ["kapers"]
+    }
+  },
   "5066312": {
     "name": "Parmigiano Reggiano 200 g",
     "aliases": {
@@ -1216,12 +1414,30 @@
       ]
     }
   },
+  "5066466": {
+    "name": "Vannamei rejer (kogt) 23-27 stk.",
+    "aliases": {
+      "it": ["gambero", "gamberi", "gamberetti", "gamberetti cotti"],
+      "en": ["shrimp", "prawn", "cooked shrimp", "cooked prawn"],
+      "da": ["rejer", "rejer kogt"],
+      "es": ["camarón", "gamba", "camarones cocidos"]
+    }
+  },
   "5066557": {
     "name": "Køkkenrulle 4 rl.",
     "aliases": {
       "it": ["carta da cucina", "rotoli da cucina"],
       "en": ["kitchen roll", "kitchen rolls", "paper towel", "paper towels"],
       "da": ["køkkenrulle", "køkkenruller"]
+    }
+  },
+  "5066569": {
+    "name": "Pitabrød 2 stk.",
+    "aliases": {
+      "it": ["pane pita", "pita"],
+      "en": ["pita bread", "pita"],
+      "da": ["pitabrød", "pita"],
+      "es": ["pan de pita", "pita"]
     }
   },
   "5067098": {
@@ -1249,12 +1465,43 @@
       "da": ["drue", "druer", "vindruer", "autumncrisp druer"]
     }
   },
+  "5068105": {
+    "name": "Hokkaido øko. lille 1 stk.",
+    "rules": {
+      "form": "fresh",
+      "gramsPerItem": 400
+    },
+    "aliases": {
+      "it": ["zucca hokkaido", "hokkaido"],
+      "en": ["hokkaido squash", "hokkaido"],
+      "da": ["hokkaido", "hokkaido græskar"],
+      "es": ["calabaza hokkaido", "hokkaido"]
+    }
+  },
+  "5069152": {
+    "name": "Shampoo Dream Length 0,25 l",
+    "aliases": {
+      "it": ["shampoo"],
+      "en": ["shampoo"],
+      "da": ["shampoo"],
+      "es": ["champú"]
+    }
+  },
   "5069793": {
     "name": "Risnudler 200 g",
     "aliases": {
       "it": ["spaghetti di riso", "noodles di riso", "vermicelli di riso"],
       "en": ["rice noodles"],
       "da": ["risnudler"]
+    }
+  },
+  "5069870": {
+    "name": "Tun poke 200 g",
+    "aliases": {
+      "it": ["tonno", "tonno poke"],
+      "en": ["tuna", "tun poke", "tuna poke"],
+      "da": ["tun", "tun poke"],
+      "es": ["atún", "atún poke", "tun poke"]
     }
   },
   "5070217": {
@@ -1264,6 +1511,15 @@
       "en": ["beef tenderloin", "beef fillet"],
       "da": ["oksemørbrad", "bøf af oksemørbrad"],
       "es": ["solomillo de ternera", "solomillo de vacuno"]
+    }
+  },
+  "5070702": {
+    "name": "Hindbær 200 g",
+    "aliases": {
+      "it": ["lampone", "lamponi", "ribes rosso"],
+      "en": ["raspberry", "raspberries"],
+      "da": ["hindbær"],
+      "es": ["frambuesa", "frambuesas"]
     }
   },
   "5071552": {
@@ -1324,6 +1580,15 @@
       ],
       "da": ["tomatpuré", "tomatpure", "tomatkoncentrat"],
       "es": ["concentrado de tomate", "pasta de tomate", "puré de tomate"]
+    }
+  },
+  "5602313": {
+    "name": "Tomatpassata 500 g",
+    "url": "https://www.nemlig.com/tomatpassata-5602313",
+    "aliases": {
+      "it": ["passata di pomodoro", "passata"],
+      "en": ["tomato passata", "passata"],
+      "da": ["tomatpassata"]
     }
   },
   "5602504": {
@@ -1390,115 +1655,6 @@
       "es": ["huevo", "huevos"]
     }
   },
-  "5603865": {
-    "name": "Jasminris 1 kg",
-    "aliases": {
-      "it": ["riso", "riso jasmine", "riso gelsomino"],
-      "en": ["rice", "jasmine rice"],
-      "da": ["ris", "jasminris"],
-      "es": ["arroz", "arroz jazmín", "arroz de grano redondo"]
-    }
-  },
-  "5605127": {
-    "name": "Kokosmælk 5-7% 0,40 l",
-    "aliases": {
-      "it": ["latte di cocco", "latte di cocco light"],
-      "en": ["coconut milk", "light coconut milk"],
-      "da": ["kokosmælk", "let kokosmælk"]
-    }
-  },
-  "5055603": {
-    "name": "Chili flager 90 g",
-    "url": "https://www.nemlig.com/chili-flager-5055603",
-    "rules": {
-      "form": "dried"
-    },
-    "aliases": {
-      "it": ["peperoncino rosso secco", "peperoncino secco"],
-      "en": [
-        "dried red chilli",
-        "dried red chili",
-        "chilli flakes",
-        "chili flakes"
-      ],
-      "da": ["chiliflager", "chili flager"]
-    }
-  },
-  "5061570": {
-    "name": "Kaffir limeblade 10 g",
-    "url": "https://www.nemlig.com/kaffir-limeblade-5061570",
-    "rules": {
-      "form": "dried"
-    },
-    "aliases": {
-      "it": ["foglie di lime kaffir"],
-      "en": ["kaffir lime leaves", "kaffir lime leaf"],
-      "da": ["kaffir limeblade"]
-    }
-  },
-  "5605626": {
-    "name": "Grøntsagsbouillon 10 stk.",
-    "url": "https://www.nemlig.com/groentsagsbouillon-5605626",
-    "pack": {
-      "amount": 10,
-      "unit": "count"
-    },
-    "notes": "Nemlig states 10 cubes / 100 g make 5 litres: one cube makes 0.5 litres. Kept separate from the saved stock pots.",
-    "aliases": {
-      "it": ["dado per brodo vegetale (dose per 0,5 l)"],
-      "en": ["vegetable stock cube for 500 ml"],
-      "da": ["grøntsagsbouillonterning til 0,5 l"]
-    }
-  },
-  "5012405": {
-    "name": "Basilikum 50 g",
-    "url": "https://www.nemlig.com/basilikum-5012405",
-    "rules": {
-      "form": "fresh"
-    },
-    "aliases": {
-      "it": ["basilico fresco in foglie"],
-      "en": ["fresh basil leaves"],
-      "da": ["friske basilikumblade"]
-    }
-  },
-  "5603266": {
-    "name": "Hønsebouillon øko. 80 g",
-    "url": "https://www.nemlig.com/hoensebouillon-oeko-5603266",
-    "aliases": {
-      "it": ["brodo di pollo in polvere"],
-      "en": [
-        "chicken stock powder",
-        "chicken bouillon powder",
-        "chicken stock granules"
-      ],
-      "da": ["hønsebouillon pulver", "hønsebouillon granulat"]
-    }
-  },
-  "5063928": {
-    "name": "Sorte oliven u. sten 350 g",
-    "url": "https://www.nemlig.com/sorte-oliven-u-sten-5063928",
-    "pack": {
-      "amount": 170,
-      "unit": "g"
-    },
-    "notes": "Pack amount is drained weight. Pieces per jar are not stated; count requirements remain unresolved.",
-    "aliases": {
-      "it": ["olive nere"],
-      "en": ["black olives", "pitted black olives"],
-      "da": ["sorte oliven", "sorte oliven uden sten"]
-    }
-  },
-  "5015534": {
-    "name": "Pistacienødder u. skal øko. 50 g",
-    "url": "https://www.nemlig.com/pistacienoedder-u-skal-oeko-5015534",
-    "notes": "Approved 2026-11-02: unsalted shelled kernels; user removes skins for recipes requesting spellati.",
-    "aliases": {
-      "it": ["pistacchi", "pistacchi al naturale, sgusciati e spellati"],
-      "en": ["unsalted shelled pistachios", "shelled pistachios"],
-      "da": ["pistacienødder uden skal", "pistacienødder u. skal"]
-    }
-  },
   "5603147": {
     "name": "Borlotti bønner øko. 390 g",
     "url": "https://www.nemlig.com/borlotti-boenner-oeko-5603147",
@@ -1516,84 +1672,43 @@
       "da": ["borlotti bønner", "borlottibønner"]
     }
   },
-  "5065559": {
-    "name": "Kapers 100 g",
-    "url": "https://www.nemlig.com/kapers-5065559",
-    "pack": {
-      "amount": 60,
-      "unit": "g"
-    },
-    "notes": "Approved 2026-11-02: vinegar-brined capers substitute for capperi sotto sale; pack amount is drained weight.",
+  "5603266": {
+    "name": "Hønsebouillon øko. 80 g",
+    "url": "https://www.nemlig.com/hoensebouillon-oeko-5603266",
     "aliases": {
-      "it": ["capperi", "capperi sotto sale"],
-      "en": ["capers", "capers in vinegar"],
-      "da": ["kapers"]
+      "it": ["brodo di pollo in polvere"],
+      "en": [
+        "chicken stock powder",
+        "chicken bouillon powder",
+        "chicken stock granules"
+      ],
+      "da": ["hønsebouillon pulver", "hønsebouillon granulat"]
     }
   },
-  "5016560": {
-    "name": "Ingefær øko. 200 g",
-    "url": "https://www.nemlig.com/ingefaer-oeko-5016560",
-    "rules": {
-      "form": "fresh"
-    },
+  "5603865": {
+    "name": "Jasminris 1 kg",
     "aliases": {
-      "it": ["zenzero fresco"],
-      "en": ["fresh ginger"],
-      "da": ["frisk ingefær"]
+      "it": ["riso", "riso jasmine", "riso gelsomino"],
+      "en": ["rice", "jasmine rice"],
+      "da": ["ris", "jasminris"],
+      "es": ["arroz", "arroz jazmín", "arroz de grano redondo"]
     }
   },
-  "5012403": {
-    "name": "Rosmarin 50 g",
-    "url": "https://www.nemlig.com/rosmarin-5012403",
-    "rules": {
-      "form": "fresh"
-    },
+  "5604817": {
+    "name": "Peanutbutter creamy øko. 340 g",
     "aliases": {
-      "it": ["rosmarino"],
-      "en": ["rosemary"],
-      "da": ["rosmarin"]
+      "it": ["burro di arachidi", "crema di arachidi"],
+      "en": ["peanut butter", "peanut butter creamy"],
+      "da": ["jordnørbør", "peanutbutter"],
+      "es": ["mantequilla de cacahuete", "pasta de cacahuete"]
     }
   },
-  "5003207": {
-    "name": "Persille bredbladet 180 g",
-    "url": "https://www.nemlig.com/persille-bredbladet-5003207",
-    "rules": {
-      "form": "fresh"
-    },
+  "5605127": {
+    "name": "Kokosmælk 5-7% 0,40 l",
     "aliases": {
-      "it": ["prezzemolo"],
-      "en": ["parsley", "flat leaf parsley"],
-      "da": ["persille", "bredbladet persille", "persille bredbladet"]
-    }
-  },
-  "5029847": {
-    "name": "Pecorino Romano 200 g",
-    "url": "https://www.nemlig.com/pecorino-romano-5029847",
-    "aliases": {
-      "it": ["pecorino", "pecorino romano"],
-      "en": ["pecorino", "pecorino romano"],
-      "da": ["pecorino", "pecorino romano"]
-    }
-  },
-  "5602313": {
-    "name": "Tomatpassata 500 g",
-    "url": "https://www.nemlig.com/tomatpassata-5602313",
-    "aliases": {
-      "it": ["passata di pomodoro", "passata"],
-      "en": ["tomato passata", "passata"],
-      "da": ["tomatpassata"]
-    }
-  },
-  "5048583": {
-    "name": "Hokkaido øko. 1 stk.",
-    "url": "https://www.nemlig.com/hokkaido-oeko-5048583",
-    "rules": {
-      "form": "fresh"
-    },
-    "aliases": {
-      "it": ["zucca", "polpa di zucca"],
-      "en": ["pumpkin", "pumpkin flesh", "hokkaido"],
-      "da": ["græskar", "hokkaido"]
+      "it": ["latte di cocco", "latte di cocco light"],
+      "en": ["coconut milk", "light coconut milk"],
+      "da": ["kokosmælk", "let kokosmælk"]
     }
   },
   "5605324": {
@@ -1607,6 +1722,140 @@
       "en": ["mango", "diced mango"],
       "da": ["mango", "mango i tern"],
       "es": ["mango", "mangos"]
+    }
+  },
+  "5605626": {
+    "name": "Grøntsagsbouillon 10 stk.",
+    "url": "https://www.nemlig.com/groentsagsbouillon-5605626",
+    "pack": {
+      "amount": 10,
+      "unit": "count"
+    },
+    "notes": "Nemlig states 10 cubes / 100 g make 5 litres: one cube makes 0.5 litres. Kept separate from the saved stock pots.",
+    "aliases": {
+      "it": ["dado per brodo vegetale (dose per 0,5 l)"],
+      "en": ["vegetable stock cube for 500 ml"],
+      "da": ["grøntsagsbouillonterning til 0,5 l"]
+    }
+  },
+  "5606634": {
+    "name": "Crokii® kål 1 stk.",
+    "aliases": {
+      "it": ["cavolo", "cavolo croccante"],
+      "en": ["cabbage", "crokii", "curly cabbage"],
+      "da": ["kål", "crokii kål"],
+      "es": ["repollo", "col"]
+    }
+  },
+  "5044237": {
+    "name": "Mark champignon øko. 200 g",
+    "rules": {
+      "form": "fresh"
+    },
+    "aliases": {
+      "it": ["champignon", "funghi champignon"],
+      "en": ["champignon", "field mushrooms", "fresh champignon mushrooms"],
+      "da": ["mark champignon", "champignon"],
+      "es": ["champiñón", "champiñones"]
+    }
+  },
+  "5047317": {
+    "name": "Pak Choi øko. 2 stk.",
+    "rules": {
+      "form": "fresh"
+    },
+    "aliases": {
+      "it": ["pak choi", "bok choy"],
+      "en": ["pak choi", "bok choy"],
+      "da": ["pak choi"],
+      "es": ["pak choi", "bok choy"]
+    }
+  },
+  "5005971": {
+    "name": "Søde kartofler øko. 500 g",
+    "rules": {
+      "form": "fresh"
+    },
+    "aliases": {
+      "it": ["patata dolce", "patate dolci"],
+      "en": ["sweet potato", "sweet potatoes"],
+      "da": ["søde kartofler", "sødkartoffel"],
+      "es": ["batata", "boniato", "batatas"]
+    }
+  },
+  "5054806": {
+    "name": "Skalotteløg øko 500 g",
+    "rules": {
+      "form": "fresh"
+    },
+    "aliases": {
+      "it": ["scalogno", "scalogni"],
+      "en": ["shallot", "shallots", "eschalot", "eschalots"],
+      "da": ["skalotteløg"],
+      "es": ["chalota", "chalotas"]
+    }
+  },
+  "5012649": {
+    "name": "Æbler Pink Lady 8 stk.",
+    "rules": {
+      "form": "fresh"
+    },
+    "aliases": {
+      "it": ["mele pink lady"],
+      "en": ["pink lady apple", "pink lady apples"],
+      "da": ["pink lady æble", "pink lady æbler"],
+      "es": ["manzana pink lady", "manzanas pink lady"]
+    }
+  },
+  "5018684": {
+    "name": "Portobello øko. 2 stk.",
+    "rules": {
+      "form": "fresh"
+    },
+    "aliases": {
+      "it": ["portobello", "funghi portobello"],
+      "en": ["portobello mushroom", "portobello mushrooms"],
+      "da": ["portobello"],
+      "es": ["hongo portobello", "hongos portobello"]
+    }
+  },
+  "5062701": {
+    "name": "Salsiccia Classic 300 g",
+    "aliases": {
+      "it": ["salsiccia", "salsiccia di maiale"],
+      "en": ["salsiccia", "pork sausage"],
+      "da": ["salsiccia"],
+      "es": ["salchicha italiana"]
+    }
+  },
+  "5056387": {
+    "name": "Kyllingebrystfilet 280 g",
+    "rules": {
+      "form": "fresh"
+    },
+    "aliases": {
+      "it": ["petto di pollo senza pelle"],
+      "en": ["skinless chicken breast", "chicken breast 280 g"],
+      "da": ["kyllingebrystfilet 280 g"],
+      "es": ["pechuga de pollo sin piel"]
+    }
+  },
+  "5601741": {
+    "name": "Tofu øko. 200 g",
+    "aliases": {
+      "it": ["tofu"],
+      "en": ["tofu"],
+      "da": ["tofu"],
+      "es": ["tofu"]
+    }
+  },
+  "5066038": {
+    "name": "Risnudler 180 g",
+    "aliases": {
+      "it": ["ris noodler"],
+      "en": ["rice noodles 180 g"],
+      "da": ["risnudler 180 g"],
+      "es": ["fideos de arroz 180 g"]
     }
   }
 }

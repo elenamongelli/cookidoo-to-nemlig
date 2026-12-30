@@ -29,7 +29,7 @@
       "name": "kitchen roll",
       "skus": ["5066557"],
       "aliases": ["køkkenrulle", "kitchen roll", "paper towels", "scottex"],
-      "interval": null,
+      "interval": { "amount": 1, "unit": "months" },
       "bufferDays": 7,
       "offerCheckEveryDays": 7
     }

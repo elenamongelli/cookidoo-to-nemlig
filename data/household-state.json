@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "answers": [
+    {
+      "id": "toilet-paper",
+      "on": "2026-12-30",
+      "answer": "enough",
+      "purchaseKey": "d714cf45145a737d91d10dc6ee2109e9acc642ae85bf6b8e6e9492355d1f5f2a",
+      "until": "2027-01-13"
+    },
+    {
+      "id": "dish-soap",
+      "on": "2026-12-30",
+      "answer": "enough",
+      "purchaseKey": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "until": "2027-01-13"
+    },
+    {
+      "id": "kitchen-roll",
+      "on": "2026-12-30",
+      "answer": "enough",
+      "purchaseKey": "2b5330a8eb606f081adfea68c30ce6d41eceddb0d211f6001c8c7b1518b2b9f1",
+      "until": "2027-01-30"
+    }
+  ],
+  "offerChecks": []
+}

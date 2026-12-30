@@ -40,6 +40,42 @@ test("identified products with uncertain quantities remain distinct from missing
   assert.equal(review.items.length, 0);
 });
 
+test("approved manual unresolved requirements stay outside the import link", () => {
+  const text = "150 g shrimp";
+  const product = {
+    name: "Shrimp product",
+    url: "https://example.test/shrimp",
+  };
+  const products = { "123": product };
+  const fingerprint = (value) =>
+    createHash("sha256").update(value).digest("hex");
+  const decisions = {
+    sourceSha256: fingerprint(text),
+    productsSha256: fingerprint(
+      JSON.stringify([["123", product.name, null]]),
+    ),
+    purchases: [],
+    estimatedSkus: [],
+    substitutions: {},
+    unresolved: [
+      {
+        line: 1,
+        sku: "123",
+        reason: "No configured conversion from g to count.",
+        quantityUncertain: true,
+      },
+    ],
+    excluded: [],
+  };
+
+  const review = buildApprovedReview(text, products, decisions);
+  assert.ok(review);
+  assert.equal(review.items.length, 0);
+  assert.equal(review.unresolved[0].quantityUncertain, true);
+  assert.equal(review.unresolved[0].productUrl, product.url);
+  assert.doesNotMatch(review.importUrl ?? "", /123-/);
+});
+
 test("the supplied ingredient chart resolves lime juice, cream and grated cheese as estimates", () => {
   const products = JSON.parse(
     readFileSync(new URL("../data/products.json", import.meta.url), "utf8"),
@@ -167,10 +203,8 @@ test("household report presents English actions before references without changi
   assert.match(text, /Stock recheck: 28 Oct 2026/);
   assert.match(text, /Offers: check now/);
   assert.match(text, /Do you have enough dish soap\?/);
-  assert.match(
-    text,
-    /Do you have enough kitchen roll\? How often should you restock it\?/,
-  );
+  assert.match(text, /Do you have enough kitchen roll\?/);
+  assert.doesNotMatch(text, /How often should you restock it\?/);
   assert.ok(
     text.indexOf("Do you have enough toilet paper?") <
       text.indexOf("RECEIPT REFERENCES"),
@@ -233,10 +267,11 @@ test("household supplies use receipt evidence and open the weekly offer buffer",
     review.items.find((item) => item.id === "dish-soap").status,
     "unknown-stock",
   );
-  assert.equal(
-    review.items.find((item) => item.id === "kitchen-roll").status,
-    "configure-interval",
-  );
+  const kitchenRoll = review.items.find((item) => item.id === "kitchen-roll");
+  assert.equal(kitchenRoll.status, "not-yet");
+  assert.equal(kitchenRoll.dueOn, "2026-11-14");
+  assert.equal(kitchenRoll.watchFrom, "2026-11-07");
+  assert.equal(kitchenRoll.question, null);
   assert.equal(
     buildHouseholdReview(config, receipts, state, "2026-10-20").items[0]
       .checkOffers,
