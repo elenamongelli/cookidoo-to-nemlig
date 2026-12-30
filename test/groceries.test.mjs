@@ -46,14 +46,12 @@ test("approved manual unresolved requirements stay outside the import link", () 
     name: "Shrimp product",
     url: "https://example.test/shrimp",
   };
-  const products = { "123": product };
+  const products = { 123: product };
   const fingerprint = (value) =>
     createHash("sha256").update(value).digest("hex");
   const decisions = {
     sourceSha256: fingerprint(text),
-    productsSha256: fingerprint(
-      JSON.stringify([["123", product.name, null]]),
-    ),
+    productsSha256: fingerprint(JSON.stringify([["123", product.name, null]])),
     purchases: [],
     estimatedSkus: [],
     substitutions: {},
